@@ -1,0 +1,12 @@
+build/
+out/
+*.user
+*.VC.db
+*.VC.opendb
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+*.dll
+
